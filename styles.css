@@ -1,0 +1,26 @@
+body {
+    background-color: #0d0d0d; /* Negro profundo */
+    color: #00ff41; /* Verde Matrix / Terminal */
+    font-family: 'Courier New', monospace;
+}
+
+.card-cyber {
+    background: #1a1a1a;
+    border: 1px solid #00f3ff; /* Cyan neón */
+    box-shadow: 0 0 10px #00f3ff;
+    border-radius: 0;
+}
+
+.btn-cyber {
+    background: transparent;
+    border: 1px solid #ff0055; /* Magenta neón */
+    color: #ff0055;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.btn-cyber:hover {
+    background: #ff0055;
+    color: #000;
+    box-shadow: 0 0 20px #ff0055;
+}
